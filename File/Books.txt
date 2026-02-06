@@ -1,0 +1,5 @@
+0;Learn Objective-C on the Mac: For OS X and IOS;Knaster, Scott;9781430241881;false
+1;Clean Code: A Handbook of Agile Software Craftsmanship;Robert C. Martin;978-0132350884;true
+2;The Pragmatic Programmer: Your Journey to Mastery (20th Anniversary Edition);Andrew Hunt, David Thomas;978-0135957059;false
+3;Introduction to Algorithms;Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein;978-0262046305;true
+4;Structure and Interpretation of Computer Programs (SICP);Harold Abelson, Gerald Jay Sussman;978-0262510875;true
