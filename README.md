@@ -25,14 +25,6 @@ A Java Swing-based desktop application for managing library operations including
   - Automatic data validation
   - Error handling for file operations
 
-## Screenshots
-
-The application features a user-friendly GUI with:
-- Book management panel
-- Borrower management panel
-- Loan management panel
-- Real-time data display area
-
 ## Project Structure
 
 ```
