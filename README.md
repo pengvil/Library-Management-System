@@ -49,11 +49,6 @@ Library-Management-System/
 └── Start.java              # Main entry point
 ```
 
-## Requirements
-
-- Java Development Kit (JDK) 8 or higher
-- Java Swing library (included in JDK)
-
 ## Installation & Setup
 
 1. Clone the repository:
@@ -105,23 +100,4 @@ The application stores data in three text files:
 
 Data format uses semicolon (;) as delimiter.
 
-## Future Enhancements
-
-- Search functionality for books and borrowers
-- Late fee calculation
-- Borrowing history
-- Database integration
-- Report generation
-- User authentication
-
-## License
-
-This project is open source and available under the MIT License.
-
-## Author
-
-Created as a Java Swing project for library management operations.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
+Contributions are welcome! 
